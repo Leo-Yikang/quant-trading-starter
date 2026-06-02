@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Build / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Test
+.pytest_cache/
+.coverage
+
+# Typst build artifacts
+*.pdf
+!doc/**/*.pdf

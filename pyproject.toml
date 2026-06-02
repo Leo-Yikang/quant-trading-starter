@@ -1,0 +1,21 @@
+[project]
+name = "quant-trading-starter"
+version = "0.2.0"
+description = "A tiny moving-average backtest for quant trading beginners."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "lykspeaking" }]
+keywords = ["quant", "backtest", "moving-average", "trading"]
+dependencies = [
+    "pandas>=2.0",
+    "yfinance>=0.2.40",
+    "matplotlib>=3.8",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
